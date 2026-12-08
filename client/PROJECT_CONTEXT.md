@@ -1,8 +1,8 @@
-# KHAN project context
+# Jdot project context
 
 ## Project overview
 
-KHAN is a frontend-only footwear storefront inspired by KHAN.pk, paired with a separate mock admin panel. There is no backend, database, API, real customer/admin authentication service, or payment processing.
+Jdot is a frontend-only footwear storefront inspired by Jdot.pk, paired with a separate mock admin panel. There is no backend, database, API, real customer/admin authentication service, or payment processing.
 
 ## Stack and commands
 

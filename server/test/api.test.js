@@ -116,7 +116,7 @@ test("product stock virtual tolerates documents that omit the sizes projection",
 test("order schema permits COD and only the specified statuses", async () => {
   const order = new Order({
     orderNumber: "ORD-20261002-ABC123",
-    customer: { name: "Ali Khan", phone: "03001234567" },
+    customer: { name: "Ali Jdot", phone: "03001234567" },
     shippingAddress: { address: "Main Road", city: "Islamabad", province: "ICT", postalCode: "44000" },
     items: [{ product: "507f1f77bcf86cd799439011", name: "Test shoe", size: 42, quantity: 1, price: 100, subtotal: 100 }],
     subtotal: 100,

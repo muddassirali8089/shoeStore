@@ -337,7 +337,7 @@ Payload:
 ```json
 {
   "customer": {
-    "name": "Ali Khan",
+    "name": "Ali Jdot",
     "phone": "03001234567",
     "email": "ali@example.com"
   },
